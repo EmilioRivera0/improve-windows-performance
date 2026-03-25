@@ -6,7 +6,8 @@ $services = @(
     "RemoteRegistry",     # Remote Registry
     "SecondaryLogon",     # Secondary Logon
     "OfflineFiles",       # Offline Files
-    "SysMain"             # SysMain (Superfetch)
+    "SysMain",            # SysMain (Superfetch)
+    "ClickToRunSvc"       # Microsoft Office Optimization Service
 )
 
 foreach ($svc in $services) {
